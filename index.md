@@ -201,7 +201,7 @@ Shijie Yang, Master, graduated in 2025, Tencent.
 
 ### Program Committee Member / Reviewer:   
 IEEE’s Transactions on Computers (IEEE TC) 2025    
-Transactions on Knowledge and Data Engineering (TKDE) 2024     
+Transactions on Knowledge and Data Engineering (TKDE) 2024, 2026             
 The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS) 2026        
 ACM Multimedia (MM) 2026      
 AAAI Conference on Artificial Intelligence (AAAI) 2026, 2027       
