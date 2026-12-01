@@ -203,7 +203,8 @@ Shijie Yang, Master, graduated in 2025, Tencent.
 - Advanced Database Technology, 2024 Autumn      
 - Software Testing, 2024 Winter      
 
-### Program Committee Member / Reviewer:   
+### Program Committee Member / Reviewer:           
+International Conference on Very Large Data Bases (VLDB) 2027          
 IEEE’s Transactions on Computers (IEEE TC) 2025    
 Transactions on Knowledge and Data Engineering (TKDE) 2024, 2026             
 The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS) 2026        
