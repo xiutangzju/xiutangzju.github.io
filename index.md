@@ -90,8 +90,12 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
   International Conference on Database and Expert Systems Applications (**DEXA**), 2024.        
   
 
-#### LLM & Multimodal Learning      
+#### LLM & Multimodal Learning       
 
+- Kaixin Jin, **Xiu Tang<sup>*</sup>**, Sai Wu, Jingyuan Chen, Chang Yao, Gang Chen.      
+  From Chains to Flows: Step-Aware Supervision for Multimodal Reasoning.         
+  The Forty-First AAAI Conference on Artificial Intelligence (**AAAI**), 2027.          
+                 
 - Wenxue Cao, **Xiu Tang<sup>*</sup>**, Huan Li, Sai Wu, Chang Yao, Lidan Shou.          
   REACT: Relevance-Enhanced Adaptive Consensus for Multi-Task Data Selection.              
   The Twentieth International Conference on Web Search and Data Mining (**WSDM Main**), 2027.            
