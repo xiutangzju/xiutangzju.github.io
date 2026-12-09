@@ -55,8 +55,12 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
   
 - **Xiu Tang**, Sai Wu, Gang Chen, Jinyang Gao, Wei Cao, Zhifei Pang.  
   [A Learning to Tune Framework for LSH.](https://ieeexplore.ieee.org/document/9458776)  
-  International Conference on Data Engineering (**ICDE**), 2021.
+  International Conference on Data Engineering (**ICDE**), 2021.               
 
+- Yizhen Wang, Yilu Wang, Zihan Liu, Rui Wang, **Xiu Tang**, Sai Wu.            
+  SplitMind: Communication-Aware U-Shaped Split Learning for Cost-Efficient LLM Fine-Tuning.     
+  IEEE International Conference on Computer Communications (INFOCOM), 2027.   
+  
 - Zhou He, Zhifei Pang, **Xiu Tang**, Sai Wu, Gang Chen.       
   [Corpus-Centric Learning for Zero-Shot Table Retrieval.](https://dl.acm.org/doi/10.1145/3805712.3809544)                
   THE 49th international ACM SIGIR conference on research and development in information retrieval (**SIGIR**), 2026.
