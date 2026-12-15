@@ -55,7 +55,11 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
   
 - **Xiu Tang**, Sai Wu, Gang Chen, Jinyang Gao, Wei Cao, Zhifei Pang.  
   [A Learning to Tune Framework for LSH.](https://ieeexplore.ieee.org/document/9458776)  
-  International Conference on Data Engineering (**ICDE**), 2021.               
+  International Conference on Data Engineering (**ICDE**), 2021.
+
+- Kunyi Li, Zhitao Wang, Long Wang, Sai Wu, Luyang Cao, Ziming Liu, Fangwen Mu, Jiameng Bai, **Xiu Tang**, Jun Zhou.        
+  CANVAS: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic.
+  International Conference on Software Engineering (**ICSE**), 2027.            
 
 - Yizhen Wang, Yilu Wang, Zihan Liu, Rui Wang, **Xiu Tang**, Sai Wu.            
   SplitMind: Communication-Aware U-Shaped Split Learning for Cost-Efficient LLM Fine-Tuning.     
@@ -209,15 +213,15 @@ Shijie Yang, Master, graduated in 2025, Tencent.
 
 ### Program Committee Member / Reviewer:           
 International Conference on Very Large Data Bases (VLDB) 2027          
-IEEE’s Transactions on Computers (IEEE TC) 2025    
 Transactions on Knowledge and Data Engineering (TKDE) 2024, 2026             
+IEEE’s Transactions on Computers (IEEE TC) 2025      
 The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS) 2026        
-ACM TheWebConf Conference Long Papers Reviewers 2027       
+ACM TheWebConf Conference Long Papers Reviewers (WWW) 2027       
 ACM Multimedia (MM) 2026       
 AAAI Conference on Artificial Intelligence (AAAI) 2026, 2027        
 International Conference on Learning Representations (ICLR) 2027               
 ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2026, 2027                
-International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR) 2026       
+International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR) 2026, 2027.            
 DBTest@SIGMOD 2024, 2026           
 The Conference on Information and Knowledge Management (CIKM) 2024, 2025, 2026             
 Data Scuence and Engineering (DSE) 2024, 2025       
