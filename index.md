@@ -58,7 +58,7 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
   International Conference on Data Engineering (**ICDE**), 2021.
 
 - Kunyi Li, Zhitao Wang, Long Wang, Sai Wu, Luyang Cao, Ziming Liu, Fangwen Mu, Jiameng Bai, **Xiu Tang**, Jun Zhou.        
-  CANVAS: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic.
+  CANVAS: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic.          
   International Conference on Software Engineering (**ICSE**), 2027.            
 
 - Yizhen Wang, Yilu Wang, Zihan Liu, Rui Wang, **Xiu Tang**, Sai Wu.            
