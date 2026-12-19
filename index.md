@@ -215,6 +215,7 @@ Shijie Yang, Master, graduated in 2025, Tencent.
 International Conference on Very Large Data Bases (VLDB) 2027          
 Transactions on Knowledge and Data Engineering (TKDE) 2024, 2026             
 IEEE’s Transactions on Computers (IEEE TC) 2025      
+Conference on Computer Vision and Pattern Recognition (CVPR) 2027
 The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS) 2026        
 ACM TheWebConf Conference Long Papers Reviewers (WWW) 2027       
 ACM Multimedia (MM) 2026       
