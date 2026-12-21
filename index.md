@@ -129,6 +129,10 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
   [OmniDA: Grounding Agentic Multimodal Data Analysis with Evidence-Aware Process Rewards.](https://aclanthology.org/2026.findings-emnlp.1066/)                 
   The 2026 Conference on Empirical Methods in Natural Language Processing (**EMNLP Finding**), 2026.
 
+- Kaixin Jin, Xiaoling Gu, Huan Li, **Xiu Tang**, Zizhao Wu, Zhou Yu.         
+  KA-Diff: A Training-Free Knowledge-Augmented Diffusion Framework with Correspondence-Aware Feature Injection.           
+  Pattern Recognition, 2027.         
+          
 - Zhenlong Dai, Xujie Song, Zitongw, Tong Niu, Jian liu, Weiqiang Wang, **Xiu Tang**, Sai Wu, Chang Yao, Jingyuan Chen.          
   [ToolSearcher: Optimizing Tool Selection at Scale via Reinforcement Learning.](https://arxiv.org/abs/2609.30906)            
   The Fortieth Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026.
@@ -218,7 +222,7 @@ IEEE’s Transactions on Computers (IEEE TC) 2025
 Conference on Computer Vision and Pattern Recognition (CVPR) 2027
 The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS) 2026        
 ACM TheWebConf Conference Long Papers Reviewers (WWW) 2027       
-ACM Multimedia (MM) 2026       
+ACM Multimedia (MM) 2026,2027       
 AAAI Conference on Artificial Intelligence (AAAI) 2026, 2027        
 International Conference on Learning Representations (ICLR) 2027               
 ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) 2026, 2027                
