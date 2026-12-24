@@ -5,7 +5,8 @@ Email: tangxiu@zju.edu.cn / [Google Scholar](https://scholar.google.com/citation
 My research interests lie generally in the area of Data Agent, LLM & Multimodal data, LLM & Code.
           
 
-### PAPERS
+### PAPERS              
+<p><em>Selected publications from the last five years (2022–2026).</em></p>         
 
 #### AI & Data              
 
@@ -52,10 +53,6 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
 - **Xiu Tang**, Sai Wu, Mingli Song, Shanshan Ying, Feifei Li, Gang Chen.  
   [PreQR: Pre-training Representation for SQL Understanding.](https://dl.acm.org/doi/10.1145/3514221.3517878)  
   The ACM Special Interest Group on Management of Data (**SIGMOD**), 2022.  
-  
-- **Xiu Tang**, Sai Wu, Gang Chen, Jinyang Gao, Wei Cao, Zhifei Pang.  
-  [A Learning to Tune Framework for LSH.](https://ieeexplore.ieee.org/document/9458776)  
-  International Conference on Data Engineering (**ICDE**), 2021.
 
 - Kunyi Li, Zhitao Wang, Long Wang, Sai Wu, Luyang Cao, Ziming Liu, Fangwen Mu, Jiameng Bai, **Xiu Tang**, Jun Zhou.        
   CANVAS: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic.          
@@ -167,9 +164,6 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
   [TWIST: Text-only Weakly Supervised Scene Text Spotting Using Pseudo Labels.](https://dl.acm.org/doi/abs/10.1145/3652583.3658075)  
   International Conference on Multimedia Retrieval (**ICMR**), 2024.          
   
-- **Xiu Tang**, Sai Wu, Gang Chen, Ke Chen, Lidan Shou.           
-  [Learning to Label with Active Learning and Reinforcement Learning.](https://link.springer.com/chapter/10.1007/978-3-030-73197-7_36)  
-  Database Systems for Advanced Applications (**DASFAA**), 2021.           
   
 
 ### STUDENTS
