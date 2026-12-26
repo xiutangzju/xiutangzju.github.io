@@ -11,10 +11,6 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
 - Kaixin Jin, **Xiu Tang<sup>*</sup>**, Sai Wu, Jingyuan Chen, Chang Yao, Gang Chen.      
   From Chains to Flows: Step-Aware Supervision for Multimodal Reasoning.         
   The Forty-First AAAI Conference on Artificial Intelligence (**AAAI**), 2027.          
-                 
-- Wenxue Cao, **Xiu Tang<sup>*</sup>**, Huan Li, Sai Wu, Chang Yao, Lidan Shou.          
-  REACT: Relevance-Enhanced Adaptive Consensus for Multi-Task Data Selection.              
-  The Twentieth International Conference on Web Search and Data Mining (**WSDM Main**), 2027.            
                           
 - Yitong Zhang, **Xiu Tang<sup>*</sup>**, Sai Wu, Qirui Yang, Chang Yao, Gang Chen.           
   [Towards Discriminative Multimodal Entity Linking for Ambiguous Entities via Hard Negative Clustering.](https://ieeexplore.ieee.org/abstract/document/11692357)                     
@@ -75,6 +71,10 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
 - **Xiu Tang**, Sai Wu, Mingli Song, Shanshan Ying, Feifei Li, Gang Chen.  
   [PreQR: Pre-training Representation for SQL Understanding.](https://dl.acm.org/doi/10.1145/3514221.3517878)  
   The ACM Special Interest Group on Management of Data (**SIGMOD**), 2022.
+
+- Wenxue Cao, **Xiu Tang<sup>*</sup>**, Huan Li, Sai Wu, Chang Yao, Lidan Shou.          
+  REACT: Relevance-Enhanced Adaptive Consensus for Multi-Task Data Selection.              
+  The Twentieth International Conference on Web Search and Data Mining (**WSDM Main**), 2027.            
 
 - Xuhang Zhu, Liyao Li, Ningtao Wang, Yanyu CHEN, Hao Chen, Wentao Ye, Ziquan Wang, Haoxing Zhai, Yu Cheng, Gang Chen, **Xiu Tang<sup>*</sup>**, Haobo Wang<sup>*</sup>.        
   [OmniDA: Grounding Agentic Multimodal Data Analysis with Evidence-Aware Process Rewards.](https://aclanthology.org/2026.findings-emnlp.1066/)                 
