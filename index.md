@@ -76,9 +76,13 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
   [PreQR: Pre-training Representation for SQL Understanding.](https://dl.acm.org/doi/10.1145/3514221.3517878)  
   The ACM Special Interest Group on Management of Data (**SIGMOD**), 2022.
 
+- Xuhang Zhu, Liyao Li, Ningtao Wang, Yanyu CHEN, Hao Chen, Wentao Ye, Ziquan Wang, Haoxing Zhai, Yu Cheng, Gang Chen, **Xiu Tang<sup>*</sup>**, Haobo Wang<sup>*</sup>.        
+  [OmniDA: Grounding Agentic Multimodal Data Analysis with Evidence-Aware Process Rewards.](https://aclanthology.org/2026.findings-emnlp.1066/)                 
+  The 2026 Conference on Empirical Methods in Natural Language Processing (**EMNLP Finding**), 2026.            
+
 - Kunyi Li, Zhitao Wang, Long Wang, Sai Wu, Luyang Cao, Ziming Liu, Fangwen Mu, Jiameng Bai, **Xiu Tang**, Jun Zhou.        
   CANVAS: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic.          
-  International Conference on Software Engineering (**ICSE**), 2027.            
+  International Conference on Software Engineering (**ICSE**), 2027.             
 
 - Yizhen Wang, Yilu Wang, Zihan Liu, Rui Wang, **Xiu Tang**, Sai Wu.            
   SplitMind: Communication-Aware U-Shaped Split Learning for Cost-Efficient LLM Fine-Tuning.     
@@ -94,16 +98,11 @@ My research interests lie generally in the area of Data Agent, LLM & Multimodal 
 
  - Sai Wu, Ruichen Xia, Dingyu Yang, Rui Wang, Huihang Lai, Jiarui Guan, Jiameng Bai, Dongxiang Zhang, **Xiu Tang**, Zhongle Xie, Peng Lu, Gang Chen.      
   [MorphingDB: A Task-Centric AI-Native DBMS for Model Management and Inference.](https://dl.acm.org/doi/10.1145/3769844)               
-  The ACM Special Interest Group on Management of Data (**SIGMOD**), 2026.
+  The ACM Special Interest Group on Management of Data (**SIGMOD**), 2026.                          
 
   - Gongsheng Yuan, Xin Li, Sai Wu, Yuean Zhu, Dingyu Yang, Chang Yao, **Xiu Tang**, Gang Chen.             
   [EACLOCK: An Efficient and Adaptive Page Replacement Algorithm to Understand Your Workload.](https://ieeexplore.ieee.org/abstract/document/11669990)               
-  IEEE Transactions on Knowledge and Data Engineering (**TKDE**), 2026.
-
-- Xuhang Zhu, Liyao Li, Ningtao Wang, Yanyu CHEN, Hao Chen, Wentao Ye, Ziquan Wang, Haoxing Zhai, Yu Cheng, Gang Chen, **Xiu Tang<sup>*</sup>**, Haobo Wang<sup>*</sup>.        
-  [OmniDA: Grounding Agentic Multimodal Data Analysis with Evidence-Aware Process Rewards.](https://aclanthology.org/2026.findings-emnlp.1066/)                 
-  The 2026 Conference on Empirical Methods in Natural Language Processing (**EMNLP Finding**), 2026.
-
+  IEEE Transactions on Knowledge and Data Engineering (**TKDE**), 2026.                      
           
 - Zhenlong Dai, Xujie Song, Zitongw, Tong Niu, Jian liu, Weiqiang Wang, **Xiu Tang**, Sai Wu, Chang Yao, Jingyuan Chen.          
   [ToolSearcher: Optimizing Tool Selection at Scale via Reinforcement Learning.](https://arxiv.org/abs/2609.30906)            
